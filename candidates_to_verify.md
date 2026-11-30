@@ -1179,3 +1179,26 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Gulf Space Technology** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-25 |
 | **xOrbita** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-25 |
 | **Momentus Space** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-25 |
+| **Sector88** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **K&S I&C** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **SATIM** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Walker in Space** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Space Systems Command** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Beijing Jingdun Technology** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **KTSAT** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **SenseNet** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Starforge** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **ARK Capture Solutions** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Synature** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Zin Boats** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Good Heat** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Ainwater** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Alterra** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Energy Vault** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Bcomp** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Minera Altair** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **GEF Capital** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Lok Capital** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Europa Fusion Industries** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **CoreWeave** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **Nebius** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
