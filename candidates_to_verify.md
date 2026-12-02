@@ -1202,3 +1202,9 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Europa Fusion Industries** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
 | **CoreWeave** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
 | **Nebius** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-11-30 |
+| **General Dynamics Mission Systems** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
+| **Eycore** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
+| **Radiant Space** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
+| **Core AI Holdings** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
+| **Skeyeon** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
+| **Space Tango** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |

@@ -3161,3 +3161,14 @@ companies:
     url: https://job-boards.greenhouse.io/revolutionspace
     board: revolutionspace
     # auto-added from Payload intel 2026-11-24
+
+  - name: General Galactic
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/generalgalactic
+    board: generalgalactic
+    # auto-added from Payload intel 2026-12-02
+
+  - name: Verra Space
+    type: workable_api
+    url: https://apply.workable.com/verraspace/
+    # auto-added from Payload intel 2026-12-02
