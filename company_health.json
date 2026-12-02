@@ -3,4468 +3,4469 @@
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-30",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 93
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 94
  },
  "2150 VC Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "5 Gyres Institute": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "75F": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "80,000 Hours Job Board": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "AAC Clyde Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "AENU Portfolio": {
-  "empty_streak": 1,
+  "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-29",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ALL.SPACE": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "AST SpaceMobile": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "ASTERRA": {
-  "empty_streak": 12,
+  "empty_streak": 13,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-18",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Aalo Atomics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Aclima": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Acre Sustainability Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Advanced Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Aerospace Corporation": {
   "empty_streak": 0,
-  "fail_streak": 15,
+  "fail_streak": 16,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-15",
   "last_ok": "2026-11-15",
-  "runs": 143
+  "runs": 144
  },
  "Aerospacelab": {
-  "empty_streak": 1,
+  "empty_streak": 2,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-29",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "African Wildlife Foundation": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Agile Space Industries": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "AgriWebb": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "AiDash": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "AirTrunk": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-05",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 117
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 118
  },
  "Airbase": {
-  "empty_streak": 121,
+  "empty_streak": 122,
   "fail_streak": 0,
   "first_tracked": "2026-08-01",
-  "last_ok": "2026-11-30",
-  "runs": 121
+  "last_ok": "2026-12-02",
+  "runs": 122
  },
  "Airbus Intelligence": {
   "empty_streak": 0,
-  "fail_streak": 15,
+  "fail_streak": 16,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-15",
   "last_ok": "2026-11-15",
-  "runs": 144
+  "runs": 145
  },
  "Aistech Space": {
-  "empty_streak": 0,
+  "empty_streak": 1,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Albedo": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Allen Institute for AI": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Altana AI": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Amazon Conservation Association": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Amazon Conservation Team": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Amber Electric": {
   "crossed_30_on": "2026-11-11",
-  "empty_streak": 49,
+  "empty_streak": 50,
   "fail_streak": 0,
   "first_tracked": "2026-09-30",
   "last_nonempty": "2026-10-12",
-  "last_ok": "2026-11-30",
-  "runs": 62
+  "last_ok": "2026-12-02",
+  "runs": 63
  },
  "Amentum": {
   "crossed_30_on": "2026-09-24",
-  "empty_streak": 97,
+  "empty_streak": 98,
   "fail_streak": 0,
   "first_tracked": "2026-08-26",
-  "last_ok": "2026-11-30",
-  "runs": 97
+  "last_ok": "2026-12-02",
+  "runs": 98
  },
  "Amperesand": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-05",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 117
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 118
  },
  "Anduril": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-09",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 83
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 84
  },
  "Antares": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-31",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 122
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 123
  },
  "Antora": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-14",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 48
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 49
  },
  "Antora Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "AnySignal": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Apex Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Aquabyte": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Arable Labs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Arbol": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Armada": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-31",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 122
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 123
  },
  "Arnergy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Astranis": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Astrolab": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Astroscale US": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 39
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 40
  },
  "At One Ventures Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Avantus": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Axelspace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Axiom Space": {
   "empty_streak": 0,
-  "fail_streak": 11,
+  "fail_streak": 12,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-19",
   "last_ok": "2026-11-19",
-  "runs": 144
+  "runs": 145
  },
  "BAE Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-29",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 124
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 125
  },
  "BSR (Business for Social Responsibility)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Baseload Capital": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Beacon": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Bedrock Ocean": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "BeeHero": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Bentley Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Besxar": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Beyond Reach Labs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Bezos Earth Fund": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "BirdLife International": {
-  "empty_streak": 0,
+  "empty_streak": 1,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "BlackSky": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Blackstone": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-28",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 34
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 35
  },
  "Blue Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-18",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 104
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 105
  },
  "Blue Frontier": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Blue Ventures": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "BlueHalo": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "BlueShift": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "Boltline": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-20",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 42
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 43
  },
  "Booz Allen": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Bridger Photonics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Brimstone": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Burnbot": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Buzz Solutions": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "C16 Biosciences": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "C4ADS": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 143
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 144
  },
  "CACI": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "CARTO": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "CDP (formerly Carbon Disclosure Project)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "CGIAR": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "CIBO Technologies": {
   "empty_streak": 134,
-  "fail_streak": 9,
+  "fail_streak": 10,
   "first_tracked": "2026-07-10",
   "last_ok": "2026-11-21",
-  "runs": 144
+  "runs": 145
  },
  "CREW Carbon": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "CTVC Climate Tech Jobs": {
-  "empty_streak": 4,
+  "empty_streak": 5,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-26",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Calibrant Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-17",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 14
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 15
  },
  "Cambium Networks": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 101
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 102
  },
  "Canada Rocket Company": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-06",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 116
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 117
  },
  "Capella Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Captura": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Carbon Direct": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Carbon Engineering": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Carbon Mapper": {
   "crossed_30_on": "2026-11-22",
-  "empty_streak": 38,
+  "empty_streak": 39,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-23",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Carbon Robotics": {
   "empty_streak": 3,
-  "fail_streak": 42,
+  "fail_streak": 43,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-16",
   "last_ok": "2026-10-19",
-  "runs": 144
+  "runs": 145
  },
  "Carbon Trust": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Carbon180": {
   "crossed_30_on": "2026-11-18",
-  "empty_streak": 42,
+  "empty_streak": 43,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-19",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "CarbonChain": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "CarbonCure": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Carbonfuture": {
   "empty_streak": 5,
-  "fail_streak": 3,
+  "fail_streak": 4,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-22",
   "last_ok": "2026-11-27",
-  "runs": 144
+  "runs": 145
  },
  "Ceres Imaging": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Charm Industrial": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Chloris Geospatial": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Circ": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Clarity AI": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Clean Air Task Force": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Clean Energy Ventures Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Climate Analytics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Climate Change Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Climate Group": {
   "crossed_30_on": "2026-11-04",
-  "empty_streak": 56,
+  "empty_streak": 57,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-05",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Climate Policy Initiative": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ClimatePartner": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ClimateWorks Foundation": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Climavision": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Climeworks": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Cloverly": {
   "empty_streak": 0,
-  "fail_streak": 49,
+  "fail_streak": 50,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-12",
   "last_ok": "2026-10-12",
-  "runs": 144
+  "runs": 145
  },
  "Commonwealth Fusion Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Conservation International": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Conservation Job Board": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Conservation Strategy Fund": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Conservation X Labs": {
-  "empty_streak": 1,
+  "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-29",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Constellation": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-15",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 77
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 78
  },
  "Constellation Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-14",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 17
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 18
  },
  "Constellr": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Convective Capital Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Cotality": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Cowboy Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "CropX": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Cropin": {
   "crossed_30_on": "2026-11-04",
-  "empty_streak": 56,
+  "empty_streak": 57,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-05",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "CubicPV": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "D-Orbit": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "DCVC Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Dandelion Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Danti": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-11",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 81
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 82
  },
  "Dawn Aerospace": {
-  "empty_streak": 8,
+  "empty_streak": 9,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-22",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Dcubed": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Deep BV": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "Defenders of Wildlife": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Descartes Underwriting": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Development Seed": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Dioxycle": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Dragonfly Aerospace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "E-Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "E3G": {
-  "empty_streak": 1,
+  "empty_streak": 2,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-29",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ENPULSION": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 100
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 101
  },
  "ESS Inc": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ETL Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-11",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 111
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 112
  },
  "EVONA": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "EagleView": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Earth-i": {
+  "empty_streak": 145,
+  "fail_streak": 0,
+  "first_tracked": "2026-07-10",
+  "last_ok": "2026-12-02",
+  "runs": 145
+ },
+ "EarthBlox": {
   "empty_streak": 144,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
- },
- "EarthBlox": {
-  "empty_streak": 143,
-  "fail_streak": 0,
-  "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "EarthDaily": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "EarthDaily Analytics (Earth Daily Analytics)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "EarthOptics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Efficient Computer": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-06",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 56
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 57
  },
  "Electra": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Electric Hydrogen": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Electric Plant": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-28",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 34
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 35
  },
  "Element 84": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Element84": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 39
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 40
  },
  "Elemental Excelerator Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ellen MacArthur Foundation": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "EnduroSat": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Energy Impact Partners Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "EnergySolutions": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 7
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 8
  },
  "Environmental Defense Fund": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Environmental Investigation Agency": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Equatic": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Equilibrium Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "EraDrive": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-20",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 42
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 43
  },
  "Esri": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Everstream Analytics": {
   "crossed_30_on": "2026-11-25",
-  "empty_streak": 35,
+  "empty_streak": 36,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-26",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Exolaunch": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Exotrail": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Extantia Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ExxonMobil": {
   "crossed_30_on": "2026-10-21",
-  "empty_streak": 70,
+  "empty_streak": 71,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "FIDO Tech": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "FOSSA Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Farmers Business Network": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Fathom": {
-  "empty_streak": 18,
+  "empty_streak": 19,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-12",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Fauna & Flora International": {
   "crossed_30_on": "2026-11-24",
-  "empty_streak": 36,
+  "empty_streak": 37,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-25",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Fervo Energy": {
-  "empty_streak": 29,
+  "crossed_30_on": "2026-12-02",
+  "empty_streak": 30,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-01",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Filtronic": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "First Street": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Flatiron Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-20",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 42
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 43
  },
  "Fleetzero": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Flexcompute": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 54
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 55
  },
  "Flowminder": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Forest Stewardship Council": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Forest Trends": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Form Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "FourKites": {
   "crossed_30_on": "2026-09-18",
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Foursquare": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Frankfurt Zoological Society": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Friends of the Earth": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Frontline Wildfire Defense": {
-  "empty_streak": 112,
+  "empty_streak": 113,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Fugro": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Fuse": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "Future Earth": {
-  "empty_streak": 134,
+  "empty_streak": 135,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-07-19",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "G2 Venture Partners Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "GHGSat": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "GalaxEye": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Galaxia": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Genasys (acq. ZoneHaven)": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "GeoOptics": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "GeologicAI": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Gilat Satellite Networks": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Gilmour Space Technologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Globhe": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Graphyte": {
   "empty_streak": 106,
-  "fail_streak": 6,
+  "fail_streak": 7,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-10",
   "last_ok": "2026-11-24",
-  "runs": 144
+  "runs": 145
  },
  "Green Project Technologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Greeneye Technology": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Greenly": {
   "crossed_30_on": "2026-10-14",
-  "empty_streak": 77,
+  "empty_streak": 78,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-14",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Greenpeace": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Greentown Labs (Green Town Labs)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Greentown Labs Jobs": {
-  "empty_streak": 7,
+  "empty_streak": 8,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-23",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Greyparrot": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-05",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 117
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 118
  },
  "GridStor": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-30",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 62
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 63
  },
  "Gridcog": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 9
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 10
  },
  "Guidewheel": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "H2Pro": {
-  "empty_streak": 18,
+  "empty_streak": 19,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-12",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "HEO": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 69
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 70
  },
  "HERE Technologies": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "HawkEye 360": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 143
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 144
  },
  "Heirloom Carbon": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Helogen": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-02",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 90
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 91
  },
  "Himalayas Remote Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-21",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 41
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 42
  },
  "Hop Aero": {
-  "empty_streak": 121,
+  "empty_streak": 122,
   "fail_streak": 0,
   "first_tracked": "2026-08-01",
-  "last_ok": "2026-11-30",
-  "runs": 121
+  "last_ok": "2026-12-02",
+  "runs": 122
  },
  "Hortau": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Hubble Network": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 129
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 130
  },
  "Hydrosat": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ICEYE": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "INNOSPACE": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "IUCN": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Idealist": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Impulse Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Indigo Ag": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Infleqtion": {
   "crossed_30_on": "2026-09-28",
-  "empty_streak": 93,
+  "empty_streak": 94,
   "fail_streak": 0,
   "first_tracked": "2026-08-30",
-  "last_ok": "2026-11-30",
-  "runs": 93
+  "last_ok": "2026-12-02",
+  "runs": 94
  },
  "Inlyte Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "InnerPlant": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "Insight M (formerly Kairos Aerospace)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-21",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 132
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 133
  },
  "Integrate": {
   "crossed_30_on": "2026-09-24",
-  "empty_streak": 97,
+  "empty_streak": 98,
   "fail_streak": 0,
   "first_tracked": "2026-08-26",
-  "last_ok": "2026-11-30",
-  "runs": 97
+  "last_ok": "2026-12-02",
+  "runs": 98
  },
  "International Fund for Animal Welfare (IFAW)": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Interos": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Intuitive Machines": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Invariant": {
   "crossed_30_on": "2026-09-13",
-  "empty_streak": 108,
+  "empty_streak": 109,
   "fail_streak": 0,
   "first_tracked": "2026-08-14",
-  "last_ok": "2026-11-30",
-  "runs": 108
+  "last_ok": "2026-12-02",
+  "runs": 109
  },
  "Inversion Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Invinity": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 9
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 10
  },
  "Isar Aerospace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Isometric": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Jupiter Intelligence": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "K2 Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Kairos Power": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-20",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 42
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 43
  },
  "Karman Space & Defense": {
-  "empty_streak": 5,
+  "empty_streak": 6,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
   "last_nonempty": "2026-11-25",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Katalyst Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Kayrros": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Kepler Communications": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ketos": {
-  "empty_streak": 0,
+  "empty_streak": 1,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Kuva Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Kymeta": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-09",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 83
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 84
  },
  "L3Harris": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Land Life Company": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "LatConnect 60": {
-  "empty_streak": 1,
+  "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-29",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Leaf Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "LeoLabs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Leonardo DRS": {
   "crossed_30_on": "2026-10-02",
-  "empty_streak": 89,
+  "empty_streak": 90,
   "fail_streak": 0,
   "first_tracked": "2026-09-03",
-  "last_ok": "2026-11-30",
-  "runs": 89
+  "last_ok": "2026-12-02",
+  "runs": 90
  },
  "Limelight Steel": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "Lithos Carbon": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "LiveEO": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Lloyd's List Intelligence": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Lloyd's Register": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Loft Orbital": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Longshot": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Lowercarbon Capital Getro": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-21",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 41
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 42
  },
  "Lunar Outpost": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Lydian": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-05",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 117
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 118
  },
  "MITRE": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 143
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 144
  },
  "Mach Industries": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 101
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 102
  },
  "MaiaSpace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Mantel": {
   "crossed_30_on": "2026-09-30",
-  "empty_streak": 91,
+  "empty_streak": 92,
   "fail_streak": 0,
   "first_tracked": "2026-09-01",
-  "last_ok": "2026-11-30",
-  "runs": 91
+  "last_ok": "2026-12-02",
+  "runs": 92
  },
  "MapHubs": {
   "crossed_30_on": "2026-10-30",
-  "empty_streak": 61,
+  "empty_streak": 62,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Mapbox": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Marine Conservation Institute": {
-  "empty_streak": 106,
+  "empty_streak": 107,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-16",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Marine Stewardship Council": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Maritime Launch Services": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Mast Reforestation": {
   "crossed_30_on": "2026-11-04",
-  "empty_streak": 56,
+  "empty_streak": 57,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-05",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Mati Carbon": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Matter Intelligence": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Maxar": {
   "empty_streak": 0,
-  "fail_streak": 2,
+  "fail_streak": 3,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-28",
   "last_ok": "2026-11-28",
-  "runs": 144
+  "runs": 145
  },
  "Mesh Optical Technologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Meteomatics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Mighty Earth": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Mission Control Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Mitiga Solutions": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Mitti Labs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "Modo Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-29",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 124
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 125
  },
  "Momentus": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Moore Foundation": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Morrow": {
-  "empty_streak": 117,
+  "empty_streak": 118,
   "fail_streak": 0,
   "first_tracked": "2026-08-05",
-  "last_ok": "2026-11-30",
-  "runs": 117
+  "last_ok": "2026-12-02",
+  "runs": 118
  },
  "Muon Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "My Climate Journey Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "NanoAvionics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "National Audubon Society": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "NatureMetrics": {
   "crossed_30_on": "2026-11-17",
-  "empty_streak": 43,
+  "empty_streak": 44,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-18",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "NatureServe": {
-  "empty_streak": 0,
+  "empty_streak": 1,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Near Space Labs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Neros Technologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-02",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 90
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 91
  },
  "NewOrbit": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Nextbillion.ai": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Nineteen Group": {
-  "empty_streak": 115,
+  "empty_streak": 116,
   "fail_streak": 0,
   "first_tracked": "2026-08-07",
-  "last_ok": "2026-11-30",
-  "runs": 115
+  "last_ok": "2026-12-02",
+  "runs": 116
  },
  "Nonprofit Jobs (Chronicle of Philanthropy)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "North Vector Dynamics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-03",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 119
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 120
  },
  "NorthStar Earth & Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Northwood Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "OVHcloud": {
   "crossed_30_on": "2026-10-29",
-  "empty_streak": 62,
+  "empty_streak": 63,
   "fail_streak": 0,
   "first_tracked": "2026-09-30",
-  "last_ok": "2026-11-30",
-  "runs": 62
+  "last_ok": "2026-12-02",
+  "runs": 63
  },
  "Ocean Conservancy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ocean Conservation Careers": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ocean Infinity": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ocean Visions": {
-  "empty_streak": 14,
+  "empty_streak": 15,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-16",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "OceanScore": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Oklo": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "Omen AI": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 21
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 22
  },
  "One Concern": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "One Tree Planted": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Open Cosmos": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "OpenGeoHub": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "OpenOcean Robotics": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Oracle": {
   "crossed_30_on": "2026-10-29",
-  "empty_streak": 62,
+  "empty_streak": 63,
   "fail_streak": 0,
   "first_tracked": "2026-09-30",
-  "last_ok": "2026-11-30",
-  "runs": 62
+  "last_ok": "2026-12-02",
+  "runs": 63
  },
  "Orange": {
   "crossed_30_on": "2026-10-21",
-  "empty_streak": 70,
+  "empty_streak": 71,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "Orbcomm": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Orbit Fab": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Orbital Lasers": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Orbital Micro Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Orbital Operations": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 38
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 39
  },
  "Orbital Paradigm": {
   "crossed_30_on": "2026-09-12",
-  "empty_streak": 109,
+  "empty_streak": 110,
   "fail_streak": 0,
   "first_tracked": "2026-08-13",
-  "last_ok": "2026-11-30",
-  "runs": 109
+  "last_ok": "2026-12-02",
+  "runs": 110
  },
  "Orbital Robotics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 39
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 40
  },
  "Orbital Sidekick": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Orca AI": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "OroraTech": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Orsted": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Outlier": {
   "crossed_30_on": "2026-10-01",
-  "empty_streak": 90,
+  "empty_streak": 91,
   "fail_streak": 0,
   "first_tracked": "2026-09-02",
-  "last_ok": "2026-11-30",
-  "runs": 90
+  "last_ok": "2026-12-02",
+  "runs": 91
  },
  "Outpost Space": {
   "empty_streak": 0,
-  "fail_streak": 31,
+  "fail_streak": 32,
   "first_tracked": "2026-07-22",
   "last_nonempty": "2026-10-30",
   "last_ok": "2026-10-30",
-  "runs": 131
+  "runs": 132
  },
  "Overstory": {
   "empty_streak": 20,
-  "fail_streak": 19,
+  "fail_streak": 20,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-15",
   "last_ok": "2026-11-11",
-  "runs": 144
+  "runs": 145
  },
  "Overture VC Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Overview Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 129
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 130
  },
  "PAL Aerospace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "PEFC International": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Pacific Fusion": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-01",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 91
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 92
  },
  "Packard Foundation": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Pano AI": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Panthera": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Patch": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Peak Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-28",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 34
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 35
  },
  "Pelagic Data Systems": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Persefoni": {
   "empty_streak": 0,
-  "fail_streak": 62,
+  "fail_streak": 63,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-29",
   "last_ok": "2026-09-29",
-  "runs": 144
+  "runs": 145
  },
  "Pew Charitable Trusts": {
   "empty_streak": 0,
-  "fail_streak": 2,
+  "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-28",
-  "last_ok": "2026-11-28",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Phoenix Tailings": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "PickTrace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-20",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 42
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 43
  },
  "Piersight": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Pix4D": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Pixalytics": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Placer.ai": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Plan A": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Planblue": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Planet A Ventures Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Planet Labs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Planetary Health Alliance": {
-  "empty_streak": 0,
+  "empty_streak": 1,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Planetary Technologies": {
-  "empty_streak": 27,
+  "empty_streak": 28,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-03",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Plant-for-the-Planet": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Planted Solar": {
   "crossed_30_on": "2026-10-21",
-  "empty_streak": 70,
+  "empty_streak": 71,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "Plastic Bank": {
   "crossed_30_on": "2026-09-30",
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Plastic Odyssey": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Plural": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 7
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 8
  },
  "Pole Star Global": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Portal Space Systems": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Precisely (MapInfo)": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Prelude Ventures Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Previsico": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Primer AI": {
   "empty_streak": 0,
-  "fail_streak": 39,
+  "fail_streak": 40,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-22",
   "last_ok": "2026-10-22",
-  "runs": 144
+  "runs": 145
  },
  "Privateer": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Project Canary": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Project Drawdown": {
   "crossed_30_on": "2026-10-04",
-  "empty_streak": 87,
+  "empty_streak": 88,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-04",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Project44": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Proteus Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 9
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 10
  },
  "Quaise": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 7
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 8
  },
  "REGENT": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-01",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 91
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 92
  },
  "Radiant": {
   "crossed_30_on": "2026-09-17",
-  "empty_streak": 104,
+  "empty_streak": 105,
   "fail_streak": 0,
   "first_tracked": "2026-08-18",
-  "last_ok": "2026-11-30",
-  "runs": 104
+  "last_ok": "2026-12-02",
+  "runs": 105
  },
  "Rain Industries": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rainforest Action Network": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rainforest Alliance": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rainforest Connection": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rainmaker": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rare Conservation": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Re:wild (formerly Global Wildlife Conservation)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Reditus Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Reef Renewal USA": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Reflex Aerospace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Relativity Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Rendezvous Robotics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "Resilinc": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Restore America's Estuaries": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Revolution Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-25",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 6
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 7
  },
  "Riskthinking.AI": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "River Mobility": {
   "crossed_30_on": "2026-09-11",
-  "empty_streak": 110,
+  "empty_streak": 111,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "Rocket Factory Augsburg": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Rocky Mountain Institute": {
   "empty_streak": 0,
-  "fail_streak": 2,
+  "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-28",
-  "last_ok": "2026-11-28",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Royal Society for Protection of Birds (RSPB)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rubicon Carbon": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Rumin8": {
   "empty_streak": 131,
-  "fail_streak": 13,
+  "fail_streak": 14,
   "first_tracked": "2026-07-10",
   "last_ok": "2026-11-17",
-  "runs": 144
+  "runs": 145
  },
  "S2G Ventures Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SB Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-30",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 62
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 63
  },
  "SOSV Portfolio": {
   "empty_streak": 0,
-  "fail_streak": 69,
+  "fail_streak": 70,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-22",
   "last_ok": "2026-09-22",
-  "runs": 144
+  "runs": 145
  },
  "SSC Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Safe Software": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SafeGraph": {
-  "empty_streak": 91,
+  "empty_streak": 92,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-31",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Saildrone": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Samara Aerospace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 39
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 40
  },
  "SambaNova (climate AI infra)": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SatSure": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SatVu": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sateliot": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Satelligence": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Satellogic": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Satelytics": {
-  "empty_streak": 88,
+  "empty_streak": 89,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-03",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Satlantis": {
-  "empty_streak": 1,
+  "empty_streak": 2,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-29",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sayari": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Schmidt Marine Jobs Board": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Schmidt Ocean Institute": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SciTec": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-13",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 109
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 110
  },
  "Science Based Targets initiative (SBTi)": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Scout Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Scripps Institution of Oceanography": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sea Machines": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sea Shepherd": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SeekOps": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Semios": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Seven Seas Ocean Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sidus Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sierra Club": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sierra Space": {
   "empty_streak": 0,
-  "fail_streak": 15,
+  "fail_streak": 16,
   "first_tracked": "2026-09-08",
   "last_nonempty": "2026-11-15",
   "last_ok": "2026-11-15",
-  "runs": 84
+  "runs": 85
  },
  "Signal Ocean": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sila Nanotechnologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-29",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 124
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 125
  },
  "Simera Sense": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 82
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 83
  },
  "Sinai Technologies": {
   "crossed_30_on": "2026-11-01",
-  "empty_streak": 59,
+  "empty_streak": 60,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-02",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Single.Earth": {
   "crossed_30_on": "2026-10-01",
-  "empty_streak": 90,
+  "empty_streak": 91,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-09-01",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SkyFi": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SkyTruth": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SkyWatch": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-04",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 58
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 59
  },
  "Skylight": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Skytek": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Slingshot Aerospace": {
-  "empty_streak": 7,
+  "empty_streak": 8,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-23",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sofar Ocean": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Solestial": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 9
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 10
  },
  "Sonnedix": {
   "crossed_30_on": "2026-09-11",
-  "empty_streak": 110,
+  "empty_streak": 111,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "Source Agriculture": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sourcemap": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "South Pole": {
-  "empty_streak": 19,
+  "empty_streak": 20,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-11",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Space Cargo Unlimited": {
   "crossed_30_on": "2026-10-21",
-  "empty_streak": 70,
+  "empty_streak": 71,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "Space Crew": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Space Industries": {
-  "empty_streak": 27,
+  "empty_streak": 28,
   "fail_streak": 0,
   "first_tracked": "2026-10-30",
   "last_nonempty": "2026-11-03",
-  "last_ok": "2026-11-30",
-  "runs": 32
+  "last_ok": "2026-12-02",
+  "runs": 33
  },
  "Space Intelligence": {
-  "empty_streak": 13,
+  "empty_streak": 14,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-17",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Space Kinetic": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-14",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 108
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 109
  },
  "Space Talent Job Board": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 143
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 144
  },
  "Space-Careers": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Spaceium": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-13",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 18
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 19
  },
  "Spexi": {
-  "empty_streak": 122,
+  "empty_streak": 123,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-07-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sphinx Defense": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-30",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 123
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 124
  },
  "Spire Global": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Spiritus": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Star Catcher": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-24",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 129
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 130
  },
  "Starcloud": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Starfish Space": {
   "crossed_30_on": "2026-10-21",
-  "empty_streak": 70,
+  "empty_streak": 71,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "Stoke Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Stoke Space Technologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-28",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 34
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 35
  },
  "SubC Imaging": {
-  "empty_streak": 104,
+  "empty_streak": 105,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-18",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SunDrive Solar": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-13",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 18
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 19
  },
  "Supercritical": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Surfrider Foundation": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sust Global": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sustainable Fisheries Partnership": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sweep": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Sylvera": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "SynMax": {
   "crossed_30_on": "2026-09-13",
   "empty_streak": 102,
-  "fail_streak": 6,
+  "fail_streak": 7,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-13",
   "last_ok": "2026-11-24",
-  "runs": 144
+  "runs": 145
  },
  "Synspective": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Syntetica": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "TRAFFIC": {
   "crossed_30_on": "2026-09-25",
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "TRL11": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-23",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 69
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 70
  },
  "Taranis": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Technosylva": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Techstars Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Telesat": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-22",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 101
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 102
  },
  "Teragen Energy": {
-  "empty_streak": 28,
+  "empty_streak": 29,
   "fail_streak": 0,
   "first_tracked": "2026-09-01",
   "last_nonempty": "2026-11-02",
-  "last_ok": "2026-11-30",
-  "runs": 91
+  "last_ok": "2026-12-02",
+  "runs": 92
  },
  "Terra.do Job Board": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-11-09",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 22
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 23
  },
  "Terradepth": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Terradot": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Terran Orbital": {
   "crossed_30_on": "2026-10-21",
-  "empty_streak": 70,
+  "empty_streak": 71,
   "fail_streak": 0,
   "first_tracked": "2026-09-22",
-  "last_ok": "2026-11-30",
-  "runs": 70
+  "last_ok": "2026-12-02",
+  "runs": 71
  },
  "The Exploration Company": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "The Nuclear Company": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-18",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 104
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 105
  },
  "The Ocean Cleanup": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "The Ocean Foundation": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Third Sphere Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Tokamak Energy": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-10-20",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 42
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 43
  },
  "TomTom": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Tomorrow.io": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Topcon Positioning Systems": {
   "empty_streak": 0,
-  "fail_streak": 11,
+  "fail_streak": 12,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-19",
   "last_ok": "2026-11-19",
-  "runs": 144
+  "runs": 145
  },
  "Transcelestial": {
-  "empty_streak": 131,
+  "empty_streak": 132,
   "fail_streak": 0,
   "first_tracked": "2026-07-22",
-  "last_ok": "2026-11-30",
-  "runs": 131
+  "last_ok": "2026-12-02",
+  "runs": 132
  },
  "Travertine": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Treefera": {
-  "empty_streak": 8,
+  "empty_streak": 9,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-22",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Trees for the Future": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Treeswift": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Trimble": {
   "crossed_30_on": "2026-11-16",
-  "empty_streak": 44,
+  "empty_streak": 45,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-17",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Trout Unlimited": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "True Anomaly": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "TrustPoint": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-11",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 81
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 82
  },
  "U-Space": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ultraviolette Automotive": {
   "crossed_30_on": "2026-10-29",
-  "empty_streak": 62,
+  "empty_streak": 63,
   "fail_streak": 0,
   "first_tracked": "2026-09-30",
-  "last_ok": "2026-11-30",
-  "runs": 62
+  "last_ok": "2026-12-02",
+  "runs": 63
  },
  "Umbra Space (Umbra Lab)": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Undo Carbon": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "United Launch Alliance": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Unseenlabs": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Urban Sky": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Ursa Major": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-26",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 97
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 98
  },
  "Ursa Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "VITO Remote Sensing": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vaisala": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Valar Atomics": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-08-12",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 110
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 111
  },
  "Varda Space Industries": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vast": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Vaulted Deep": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Verdox": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Veritree": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Verra": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Veson Nautical": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vesta": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vexcel Data Program": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vibrant Planet": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vortexa": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Voyager Technologies": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Voyager Ventures Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Vulcan EarthRanger": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Watershed": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "WattTime": {
   "crossed_30_on": "2026-09-17",
-  "empty_streak": 104,
+  "empty_streak": 105,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-08-17",
-  "last_ok": "2026-11-30",
-  "runs": 143
+  "last_ok": "2026-12-02",
+  "runs": 144
  },
  "WeForest": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "WeatherXM": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Western Resource Advocates": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Wild Salmon Center": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "WildAid": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Wildlife Conservation Network": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Wildlife Trust of India": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Wildlife Works": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Windfall Bio": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Windward": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Woods Hole Oceanographic Institution": {
   "empty_streak": 0,
-  "fail_streak": 2,
+  "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-28",
-  "last_ok": "2026-11-28",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Work at a Startup (YC)": {
   "crossed_30_on": "2026-11-29",
-  "empty_streak": 31,
+  "empty_streak": 32,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-10-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "World Climate Foundation": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "World Fund Portfolio": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "World Labs": {
   "empty_streak": 3,
-  "fail_streak": 80,
+  "fail_streak": 81,
   "first_tracked": "2026-07-22",
   "last_nonempty": "2026-09-08",
   "last_ok": "2026-09-11",
-  "runs": 131
+  "runs": 132
  },
  "World Resources Institute": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "World Wildlife Fund": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Wyvern": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "XDI Systems": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "XOCEAN": {
-  "empty_streak": 144,
+  "empty_streak": 145,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Xeneta": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Xona Space": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Xplore": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Y Combinator Jobs": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Zeno Power": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-08",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 84
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 85
  },
  "Zero Gravity": {
   "crossed_30_on": "2026-10-17",
-  "empty_streak": 74,
+  "empty_streak": 75,
   "fail_streak": 0,
   "first_tracked": "2026-09-18",
-  "last_ok": "2026-11-30",
-  "runs": 74
+  "last_ok": "2026-12-02",
+  "runs": 75
  },
  "ZeroNorth": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "Zesty.ai": {
-  "empty_streak": 7,
+  "empty_streak": 8,
   "fail_streak": 0,
   "first_tracked": "2026-07-10",
   "last_nonempty": "2026-11-23",
-  "last_ok": "2026-11-30",
-  "runs": 144
+  "last_ok": "2026-12-02",
+  "runs": 145
  },
  "ispace": {
   "empty_streak": 0,
   "fail_streak": 0,
   "first_tracked": "2026-09-11",
-  "last_nonempty": "2026-11-30",
-  "last_ok": "2026-11-30",
-  "runs": 81
+  "last_nonempty": "2026-12-02",
+  "last_ok": "2026-12-02",
+  "runs": 82
  }
 }
