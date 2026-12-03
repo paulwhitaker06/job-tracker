@@ -1208,3 +1208,7 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Core AI Holdings** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
 | **Skeyeon** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
 | **Space Tango** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-02 |
+| **KMI Space** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
+| **Wheere** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
+| **Telesat Government Solutions** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
+| **ParsecAerospace** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
