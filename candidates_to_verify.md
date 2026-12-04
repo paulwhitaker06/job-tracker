@@ -1212,3 +1212,10 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Wheere** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
 | **Telesat Government Solutions** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
 | **ParsecAerospace** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-03 |
+| **VXB Aerospace** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **SATELYX** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **Cisco** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **Tyvak International** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **Helio** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **Berlin Space Technologies** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **SkyLabs** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
