@@ -3172,3 +3172,14 @@ companies:
     type: workable_api
     url: https://apply.workable.com/verraspace/
     # auto-added from Payload intel 2026-12-02
+
+  - name: Panthalassa
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/panthalassa
+    board: panthalassa
+    # auto-added from Payload intel 2026-12-07
+
+  - name: Ocean Atomics
+    type: ashby_api
+    url: https://api.ashbyhq.com/posting-api/job-board/ocean-atomics
+    # auto-added from Payload intel 2026-12-07

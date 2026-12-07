@@ -1219,3 +1219,20 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Helio** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
 | **Berlin Space Technologies** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
 | **SkyLabs** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-04 |
+| **Reonic** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Valternative** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Yingong Technology** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Mysa** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Thermosphr** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Newtwen** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Active Surfaces** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Re-Twin Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **PCG Power** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **ib vogt** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Freyr Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **my-PV** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Ambienta** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Planet A** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **TerraWave** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Global Laser Enrichment** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Chery** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
