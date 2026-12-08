@@ -1236,3 +1236,6 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **TerraWave** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
 | **Global Laser Enrichment** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
 | **Chery** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-07 |
+| **Astrion** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-08 |
+| **Smartfin Space & Defence Fund** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-08 |
+| **InspeCity Space Laboratories** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-08 |
