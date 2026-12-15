@@ -3183,3 +3183,9 @@ companies:
     type: ashby_api
     url: https://api.ashbyhq.com/posting-api/job-board/ocean-atomics
     # auto-added from Payload intel 2026-12-07
+
+  - name: Waverley Street Foundation
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/waverleystreetfoundation
+    board: waverleystreetfoundation
+    # auto-added from Payload intel 2026-12-15

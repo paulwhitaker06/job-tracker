@@ -1239,3 +1239,36 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Astrion** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-08 |
 | **Smartfin Space & Defence Fund** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-08 |
 | **InspeCity Space Laboratories** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-08 |
+| **Broadwing Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Low Carbon Infrastructure (LCI)** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **ADM** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Mitsubishi Heavy Industries (MHI)** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Mitsubishi Power** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Mizuho Financial Group** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Mitsubishi UFJ Financial Group (MUFG)** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Entropy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **NET Power** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Rivan Industries** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **ChainCraft** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Burro** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Holiferm** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Beebop** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Hubber** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Aquafortus** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Cloud Energy Cube (yun neng mo fang)** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **MINML** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Electrogenos** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **WAVR Technologies** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Mercury Computing** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **EarthEn Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **ARKLE Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **AMEA Power** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Modern Mill** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Ecozen** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **EH Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Formbay** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Solengie** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **LG Energy Solution** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Nuclearelectrica** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Jilin Connell** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **Mitsui Chemicals** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
