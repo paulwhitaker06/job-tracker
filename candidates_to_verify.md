@@ -1272,3 +1272,7 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Nuclearelectrica** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
 | **Jilin Connell** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
 | **Mitsui Chemicals** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-15 |
+| **iSEE** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
+| **Matterwave Ventures** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
+| **CLS** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
+| **Bridgestone** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
