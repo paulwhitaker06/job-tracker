@@ -3189,3 +3189,8 @@ companies:
     url: https://job-boards.greenhouse.io/waverleystreetfoundation
     board: waverleystreetfoundation
     # auto-added from Payload intel 2026-12-15
+
+  - name: Glacier
+    type: ashby_api
+    url: https://api.ashbyhq.com/posting-api/job-board/glacier
+    # auto-added from Payload intel 2026-12-19

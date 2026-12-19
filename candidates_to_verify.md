@@ -1276,3 +1276,7 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Matterwave Ventures** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
 | **CLS** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
 | **Bridgestone** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-16 |
+| **Tensorfield** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
+| **Beewise** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
+| **Blackhorn Ventures** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
+| **Currence** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
