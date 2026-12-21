@@ -3194,3 +3194,21 @@ companies:
     type: ashby_api
     url: https://api.ashbyhq.com/posting-api/job-board/glacier
     # auto-added from Payload intel 2026-12-19
+
+  - name: Powerdot
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/powerdot
+    board: powerdot
+    # auto-added from Payload intel 2026-12-21
+
+  - name: Aypa Power
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/aypapower
+    board: aypapower
+    # auto-added from Payload intel 2026-12-21
+
+  - name: CoStar
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/costar
+    board: costar
+    # auto-added from Payload intel 2026-12-21

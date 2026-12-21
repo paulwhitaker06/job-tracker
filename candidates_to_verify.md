@@ -1280,3 +1280,29 @@ Re-check notes, 2026-09-10 radar cross-check (no growth; every hit was an alias 
 | **Beewise** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
 | **Blackhorn Ventures** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
 | **Currence** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-19 |
+| **Crux** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Catharos** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **BEO** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Savitar Enterprises** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **AI Clearing** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Qvantum** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Candela** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Trella** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Rhinoflux** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **nGrid Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **TerraFerno** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Arevon Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Yanara** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Apex Clean Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Ashtead Technology** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **LIS Technologies** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **FOR EV** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Flux XII** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Galileo Empower** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Ortus Energy Ireland** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Octopus Energy** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **GM** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Zanskar** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Real Ice** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Capella** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
+| **Safran.AI** | | Payload intel mention; on the outreach radar pipeline | probes missed 2026-12-21 |
