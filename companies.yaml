@@ -3212,3 +3212,19 @@ companies:
     url: https://job-boards.greenhouse.io/costar
     board: costar
     # auto-added from Payload intel 2026-12-21
+
+  - name: Project Omega
+    type: greenhouse_api
+    url: https://job-boards.greenhouse.io/projectomega
+    board: projectomega
+    # auto-added from Payload intel 2026-12-22
+
+  - name: ThinkOrbital
+    type: ashby_api
+    url: https://api.ashbyhq.com/posting-api/job-board/thinkorbital
+    # auto-added from Payload intel 2026-12-22
+
+  - name: Bedrock Energy
+    type: lever_api
+    url: https://jobs.lever.co/bedrockenergy
+    # auto-added from Payload intel 2026-12-22
